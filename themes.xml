@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.NeonTap" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#00F0FF</item>
+        <item name="colorOnPrimary">#001418</item>
+        <item name="colorSecondary">#9D4DFF</item>
+        <item name="android:windowBackground">#05060A</item>
+        <item name="android:statusBarColor">#05060A</item>
+        <item name="android:navigationBarColor">#05060A</item>
+    </style>
+</resources>

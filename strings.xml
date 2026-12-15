@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">NEON TAP</string>
+    <string name="accessibility_service_description">NEON TAP uses this service only to perform the taps you start from its floating buttons. It does not read, record or store anything on your screen.</string>
+</resources>
